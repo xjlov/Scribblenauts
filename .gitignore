@@ -2,25 +2,149 @@
 __pycache__/
 *.py[cod]
 *.pyo
-*.egg-info/
-dist/
-build/
-
-# Virtual env
-venv/
-env/
 
 # IDE
 .idea/
-*.iml
+.vscode/
 
-# 大素材 / 临时文件
-*.zip
-*.rar
-*.psd
-*.aseprite
+# Temp
 Thumbs.db
-.DS_Store
+*.zip *.rar
+downloads/
+scripts/
 
-# 原始素材（只跟踪用到的）
-assets/raw/
+# ── assets — 未被游戏代码引用的冗余目录 ──
+# backgrounds: 只用 misc/，clouds/parallax/vector 不用
+assets/backgrounds/clouds/
+assets/backgrounds/parallax/
+assets/backgrounds/vector/
+# kenney_animals: 只用 PNG/Round/，其他风格不用
+assets/kenney_animals/PNG/Round (outline)/
+assets/kenney_animals/PNG/Round without details/
+assets/kenney_animals/PNG/Round without details (outline)/
+assets/kenney_animals/PNG/Square/
+assets/kenney_animals/PNG/Square (outline)/
+assets/kenney_animals/PNG/Square without details/
+assets/kenney_animals/PNG/Square without details (outline)/
+assets/kenney_animals/Spritesheet/
+assets/kenney_animals/Vector/
+# kenney_board_icons: 只用 Default 64px
+assets/kenney_board_icons/PNG/Double (128px)/
+assets/kenney_board_icons/Tilesheet/
+assets/kenney_board_icons/Vector/
+assets/kenney_board_icons/kenney_board-game-icons/
+# kenney_platformer: 只用 PNG/ 下的部分子目录
+assets/kenney_platformer/KEN/
+assets/kenney_platformer/Spritesheets/
+assets/kenney_platformer/Vector/
+# kenney_scribble_platformer: 只用 PNG/Default/
+assets/kenney_scribble_platformer/Construct/
+assets/kenney_scribble_platformer/PNG/Retina/
+assets/kenney_scribble_platformer/Spritesheet/
+assets/kenney_scribble_platformer/Vector/
+assets/kenney_scribble_platformer/kenney_scribble-platformer/
+# kenney_vehicles: 只用 PNG/Cars/
+assets/kenney_vehicles/PNG/Characters/
+assets/kenney_vehicles/PNG/Props/
+assets/kenney_vehicles/Spritesheet/
+assets/kenney_vehicles/kenney_pixel-vehicle-pack/
+# kenney_buildings: 只用 Tiles/，不用 Vector 和重复包
+assets/kenney_buildings/Vector/
+assets/kenney_buildings/kenney_platformer-art-buildings/
+# kenney_mushrooms: 只用 PNG/，不用 Vector 和重复包
+assets/kenney_mushrooms/Vector/
+assets/kenney_mushrooms/kenney_platformer-art-mushrooms/
+# kenney_platformer_chars: 只用 Adventurer/Poses/
+assets/kenney_platformer_chars/PNG/Female/
+assets/kenney_platformer_chars/PNG/Player/
+assets/kenney_platformer_chars/PNG/Soldier/
+assets/kenney_platformer_chars/PNG/Zombie/
+assets/kenney_platformer_chars/Vector/
+# 完全未引用的包
+assets/kenney_pixel_platformer/
+assets/kenney_roguelike/
+assets/kenney_ui_pixel/
+# medieval/ 与 medieval_fantasy/ 重复
+assets/medieval/
+# platformer_pack: 不用 Enemies/ 和 Vector/
+assets/platformer_pack/Enemies/
+assets/platformer_pack/Vector/
+# redhair_pack: 只用 Transparent PNG/
+assets/redhair_pack/GIF samples/
+# sprites: 只用 items_deluxe/keyRed.png 和 ninja/items/gold-key.png
+assets/sprites/animals/
+assets/sprites/characters/
+assets/sprites/enemies/
+assets/sprites/enemies_deluxe/
+assets/sprites/items/
+assets/sprites/items_misc/
+assets/sprites/medieval/
+assets/sprites/misc/
+assets/sprites/player/
+assets/sprites/player_deluxe/
+assets/sprites/prehistoric/
+assets/sprites/rpg/
+assets/sprites/rpg_part2/
+assets/sprites/shooter/
+assets/sprites/space/
+assets/sprites/vehicles/
+assets/sprites/western/
+# tiles/ 与 platformer_pack/Tiles 重复
+assets/tiles/
+# ui/ 与 platformer_pack/HUD 重复
+assets/ui/
+# sunny_land: 不用 environment/ 和大部分 sprites 子目录（除 player/）
+assets/sunny_land/environment/
+assets/sunny_land/sprites/cherry/
+assets/sunny_land/sprites/eagle/
+assets/sunny_land/sprites/enemy-death/
+assets/sunny_land/sprites/frog/
+assets/sunny_land/sprites/gem/
+assets/sunny_land/sprites/item-feedback/
+assets/sunny_land/sprites/opossum/
+# 旧文档
+docs/02-srs.md
+docs/README.md
+# 杂项
+asset_downloader.py
+
+# ── 未引用的素材目录 ──
+assets/backgrounds/clouds/
+assets/backgrounds/parallax/
+assets/backgrounds/vector/
+assets/kenney_pixel_platformer/
+assets/kenney_roguelike/
+assets/kenney_ui_pixel/
+assets/medieval/
+assets/sprites/characters/
+assets/sprites/items/
+assets/sprites/player/
+assets/sprites/player_deluxe/
+assets/sprites/animals/
+assets/sprites/enemies/
+assets/sprites/enemies_deluxe/
+assets/tiles/
+assets/ui/
+assets/kenney_animals/Spritesheet/
+assets/kenney_animals/Vector/
+assets/kenney_board_icons/Tilesheet/
+assets/kenney_board_icons/Vector/
+assets/kenney_board_icons/kenney_board-game-icons/
+assets/kenney_buildings/Vector/
+assets/kenney_buildings/kenney_platformer-art-buildings/
+assets/kenney_mushrooms/Vector/
+assets/kenney_mushrooms/kenney_platformer-art-mushrooms/
+assets/kenney_scribble_platformer/Construct/
+assets/kenney_scribble_platformer/Spritesheet/
+assets/kenney_scribble_platformer/Vector/
+assets/kenney_scribble_platformer/kenney_scribble-platformer/
+assets/kenney_vehicles/Spritesheet/
+assets/kenney_vehicles/kenney_pixel-vehicle-pack/
+assets/kenney_platformer/KEN/
+assets/kenney_platformer/Spritesheets/
+assets/kenney_platformer/Vector/
+assets/kenney_platformer_chars/Vector/
+assets/platformer_pack/Enemies/
+assets/platformer_pack/Vector/
+assets/redhair_pack/GIF samples/
+
