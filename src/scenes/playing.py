@@ -603,19 +603,33 @@ class PlayingScene(Scene):
                     self._msg("庄稼浇好了！" if t.label == "庄稼地" else "到达！", COLOR_SUCCESS, 2.0)
                     self.app.particles.emit(t.x, t.y, 15, "spark")
 
-        # NPC 需求检查（带 task 完成状态）
+        # NPC 需求检查 + 部分进度反馈
         for npc in self.npcs:
-            if not npc.completed:
-                if npc.check_need(self.player, self.items, self.scene_flags, self.task_objects):
-                    npc.mark_complete()
-                    self._msg(f"{npc.name} 完成！", COLOR_SUCCESS, duration=2.0)
-                    self.app.particles.emit(npc.x, npc.y - 40, 20, "spark")
-                    if all(n.completed for n in self.npcs):
-                        # Starite 出现
-                        if self.starite.state == Starite.HIDDEN:
-                            self.starite.show()
-                            self._msg("Starite 出现了！", COLOR_TEXT_ACCENT, duration=3.0)
-                            self.app.particles.emit(self.starite.x, self.starite.y, 30, "spark")
+            if npc.completed:
+                continue
+            # 对 all 类型的 need，检查每个子条件给出实时进度
+            need = npc.need
+            if need.get("type") == "all":
+                total = len(need.get("conditions", []))
+                done = 0
+                for c in need["conditions"]:
+                    if npc._check_single(c, self.player, self.items, self.scene_flags, self.task_objects):
+                        done += 1
+                prev_done = getattr(npc, "_partial_done", 0)
+                if done != prev_done:
+                    npc._partial_done = done
+                    if done > 0 and done < total:
+                        self._msg(f"{npc.name}: 对了！还需其他 ({done}/{total})", (255, 200, 100), duration=2.0)
+
+            if npc.check_need(self.player, self.items, self.scene_flags, self.task_objects):
+                npc.mark_complete()
+                self._msg(f"{npc.name} 完成！", COLOR_SUCCESS, duration=2.0)
+                self.app.particles.emit(npc.x, npc.y - 40, 20, "spark")
+                if all(n.completed for n in self.npcs):
+                    if self.starite.state == Starite.HIDDEN:
+                        self.starite.show()
+                        self._msg("Starite 出现了！", COLOR_TEXT_ACCENT, duration=3.0)
+                        self.app.particles.emit(self.starite.x, self.starite.y, 30, "spark")
 
         # 收集 Starite
         if self.starite.is_collectible():
