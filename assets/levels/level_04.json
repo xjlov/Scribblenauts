@@ -1,0 +1,22 @@
+{
+  "id": "level_04", "name": "遗忘之门", "subtitle": "Forgotten Gate", "theme": "jungle",
+  "objective": "一扇锁住的门挡住了去路！想办法过去！",
+  "gravity": "default", "ground": {"y": 660, "tile": "grass"},
+  "platforms": [
+    {"x": 640, "y": 690, "w": 2000, "h": 60, "tile": "grass"},
+    {"x": 200, "y": 530, "w": 200, "h": 70, "tile": "dirt"},
+    {"x": 480, "y": 540, "w": 80, "h": 120, "tile": "door", "obj": "door"},
+    {"x": 340, "y": 540, "w": 60, "h": 120, "tile": "stone", "obj": "wall"},
+    {"x": 620, "y": 540, "w": 60, "h": 120, "tile": "stone", "obj": "wall"},
+    {"x": 900, "y": 500, "w": 240, "h": 80, "tile": "dirt"},
+    {"x": 1100, "y": 460, "w": 140, "h": 70, "tile": "crate"},
+    {"x": 65, "y": 450, "w": 30, "h": 80, "obj": "tree"},
+    {"x": 720, "y": 470, "w": 30, "h": 80, "obj": "tree"},
+    {"x": 1220, "y": 450, "w": 30, "h": 80, "obj": "tree"}
+  ],
+  "npcs": [
+    {"id": "explorer", "x": 780, "y": 600, "name": "探险家", "dialog": "这门锁住了过不去！两边是高墙绕不开，得想个办法打开它！", "need": {"type": "no_hazard", "flag": "door_locked"}}
+  ],
+  "starite": {"x": 1080, "y": 600, "hidden": true},
+  "recommended_words": ["key", "axe", "rock"]
+}

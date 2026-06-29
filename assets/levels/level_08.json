@@ -1,0 +1,27 @@
+{
+  "id": "level_08", "name": "马戏大结局", "subtitle": "Circus Finale", "theme": "circus",
+  "objective": "狮子逃出笼子了！小丑和观众还需要道具！",
+  "gravity": "default", "ground": {"y": 660, "tile": "grass"},
+  "platforms": [
+    {"x": 640, "y": 690, "w": 2000, "h": 60, "tile": "grass"},
+    {"x": 200, "y": 530, "w": 200, "h": 80, "tile": "dirt"},
+    {"x": 540, "y": 480, "w": 240, "h": 70, "tile": "brick"},
+    {"x": 260, "y": 360, "w": 180, "h": 120, "tile": "crate", "obj": "cage"},
+    {"x": 920, "y": 460, "w": 200, "h": 70, "tile": "dirt"},
+    {"x": 1150, "y": 480, "w": 160, "h": 70, "tile": "grass"},
+    {"x": 55, "y": 450, "w": 30, "h": 80, "obj": "tree"},
+    {"x": 1250, "y": 440, "w": 30, "h": 80, "obj": "tree"}
+  ],
+  "task_objects": [
+    {"x": 640, "y": 280, "kind": "lion", "id": "lion_01"},
+    {"x": 1150, "y": 440, "kind": "balloon", "id": "balloon_01"},
+    {"x": 1220, "y": 440, "kind": "cake", "id": "cake_01"}
+  ],
+  "npcs": [
+    {"id": "tamer", "x": 120, "y": 600, "name": "驯兽师", "dialog": "狮子跑出来了！得把它赶回笼子里！再找个帮手来表演！", "need": {"type": "all", "conditions": [{"type": "task_in_area", "task_id": "lion_01", "rect": [90, 200, 280, 280]}, {"type": "item_near_npc", "name": "dog", "range": 200}]}},
+    {"id": "clown", "x": 880, "y": 600, "name": "小丑", "dialog": "我需要道具表演！台上有个气球，我还需要一个坐骑！", "need": {"type": "all", "conditions": [{"type": "task_done", "task_id": "balloon_01"}, {"type": "item_near_npc", "names": ["horse", "cow"], "range": 200}]}},
+    {"id": "audience", "x": 1100, "y": 600, "name": "观众", "dialog": "我要看表演！给我带份甜点和一朵花来！", "need": {"type": "all", "conditions": [{"type": "task_done", "task_id": "cake_01"}, {"type": "item_near_npc", "name": "flower", "range": 200}]}}
+  ],
+  "starite": {"x": 640, "y": 300, "hidden": true},
+  "recommended_words": ["balloon", "cake", "dog", "horse", "flower"]
+}

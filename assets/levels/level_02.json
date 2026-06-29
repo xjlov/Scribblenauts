@@ -1,0 +1,31 @@
+{
+  "id": "level_02", "name": "阳光农场", "subtitle": "Farm Helper", "theme": "farm",
+  "objective": "小猪跑出围栏了！庄稼快干死了！帮帮牧人！",
+  "gravity": "default", "ground": {"y": 660, "tile": "grass"},
+  "platforms": [
+    {"x": 640, "y": 690, "w": 2000, "h": 60, "tile": "grass"},
+    {"x": 240, "y": 530, "w": 180, "h": 70, "tile": "dirt"},
+    {"x": 520, "y": 470, "w": 200, "h": 70, "tile": "dirt"},
+    {"x": 820, "y": 500, "w": 200, "h": 70, "tile": "dirt"},
+    {"x": 1120, "y": 480, "w": 180, "h": 70, "tile": "grass"},
+    {"x": 820, "y": 540, "w": 20, "h": 100, "tile": "fence", "obj": "fence"},
+    {"x": 1100, "y": 540, "w": 20, "h": 100, "tile": "fence", "obj": "fence"},
+    {"x": 65, "y": 450, "w": 30, "h": 80, "obj": "tree"},
+    {"x": 350, "y": 480, "w": 30, "h": 80, "obj": "tree"},
+    {"x": 680, "y": 460, "w": 30, "h": 80, "obj": "tree"},
+    {"x": 960, "y": 470, "w": 30, "h": 80, "obj": "tree"},
+    {"x": 1220, "y": 480, "w": 30, "h": 80, "obj": "tree"}
+  ],
+  "task_objects": [
+    {"x": 250, "y": 600, "kind": "pig", "id": "pig_A"},
+    {"x": 380, "y": 600, "kind": "pig", "id": "pig_B"},
+    {"x": 520, "y": 600, "kind": "pig", "id": "pig_C"},
+    {"x": 780, "y": 600, "kind": "target", "label": "庄稼地", "id": "crop_01"}
+  ],
+  "npcs": [
+    {"id": "farmer1", "x": 180, "y": 600, "name": "牧人", "dialog": "小猪全跑出来了！它们不肯回去，得想个办法把圈进右边围栏里！", "need": {"type": "all", "conditions": [{"type": "task_in_area", "task_id": "pig_A", "rect": [820, 300, 280, 380]}, {"type": "task_in_area", "task_id": "pig_B", "rect": [820, 300, 280, 380]}, {"type": "task_in_area", "task_id": "pig_C", "rect": [820, 300, 280, 380]}]}},
+    {"id": "farmer2", "x": 550, "y": 600, "name": "庄稼人", "dialog": "庄稼都快旱死了！地面都裂开了！", "need": {"type": "task_done", "task_id": "crop_01"}}
+  ],
+  "starite": {"x": 960, "y": 600, "hidden": true},
+  "recommended_words": ["dog", "water", "bucket"]
+}

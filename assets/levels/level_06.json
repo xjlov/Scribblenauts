@@ -1,0 +1,22 @@
+{
+  "id": "level_06", "name": "海盗宝藏", "subtitle": "Pirate Treasure", "theme": "pirate",
+  "objective": "宝箱锁住了！瞭望塔太高爬不上去！帮帮海盗！",
+  "gravity": "default", "ground": {"y": 660, "tile": "sand"},
+  "platforms": [
+    {"x": 640, "y": 690, "w": 2000, "h": 60, "tile": "sand"},
+    {"x": 240, "y": 530, "w": 200, "h": 70, "tile": "dirt"},
+    {"x": 380, "y": 430, "w": 180, "h": 60, "tile": "crate"},
+    {"x": 700, "y": 480, "w": 200, "h": 70, "tile": "dirt"},
+    {"x": 1060, "y": 380, "w": 160, "h": 200, "tile": "crate"},
+    {"x": 65, "y": 450, "w": 30, "h": 80, "obj": "tree"},
+    {"x": 560, "y": 460, "w": 30, "h": 80, "obj": "tree"},
+    {"x": 1220, "y": 450, "w": 30, "h": 80, "obj": "tree"}
+  ],
+  "task_objects": [{"x": 380, "y": 390, "kind": "chest", "id": "chest_01"}],
+  "npcs": [
+    {"id": "captain", "x": 250, "y": 600, "name": "海盗船长", "dialog": "宝箱锁住了打不开！我还缺一把好武器！", "need": {"type": "all", "conditions": [{"type": "task_done", "task_id": "chest_01"}, {"type": "item_near_npc", "names": ["axe", "hammer", "shovel", "spear", "bow", "pickaxe"], "range": 200}]}},
+    {"id": "lookout", "x": 1060, "y": 300, "name": "瞭望员", "dialog": "塔太高了我下不去也上不来！", "need": {"type": "reach_pos", "rect": [980, 240, 160, 60]}}
+  ],
+  "starite": {"x": 1060, "y": 260, "hidden": true},
+  "recommended_words": ["key", "axe", "ladder", "balloon"]
+}

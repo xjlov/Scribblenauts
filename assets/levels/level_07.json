@@ -1,0 +1,22 @@
+{
+  "id": "level_07", "name": "冰封山脉", "subtitle": "Frozen Peak", "theme": "snow",
+  "objective": "登山者快冻僵了！石台上有本书要用！快来救人！",
+  "gravity": "default", "ground": {"y": 660, "tile": "snow"},
+  "platforms": [
+    {"x": 640, "y": 690, "w": 2000, "h": 60, "tile": "snow"},
+    {"x": 260, "y": 520, "w": 220, "h": 80, "tile": "dirt"},
+    {"x": 640, "y": 350, "w": 220, "h": 70, "tile": "stone"},
+    {"x": 940, "y": 440, "w": 160, "h": 70, "tile": "stone"},
+    {"x": 400, "y": 430, "w": 140, "h": 50, "tile": "snow"}
+  ],
+  "task_objects": [
+    {"x": 640, "y": 310, "kind": "hay", "label": "柴堆", "id": "fire_hay"},
+    {"x": 940, "y": 400, "kind": "book", "id": "book_01"}
+  ],
+  "npcs": [
+    {"id": "climber", "x": 160, "y": 600, "name": "登山者", "dialog": "太冷了！柴堆点不着，我快冻僵了！还饿得不行…", "need": {"type": "all", "conditions": [{"type": "task_done", "task_id": "fire_hay"}, {"type": "item_near_npc", "names": ["apple", "cake", "bread", "cheese", "meat"], "range": 200}]}},
+    {"id": "hiker", "x": 1080, "y": 600, "name": "徒步者", "dialog": "那边石台上有本书我够不到，能帮我拿一下吗？", "need": {"type": "task_done", "task_id": "book_01"}}
+  ],
+  "starite": {"x": 640, "y": 320, "hidden": true},
+  "recommended_words": ["fire", "apple", "ladder"]
+}

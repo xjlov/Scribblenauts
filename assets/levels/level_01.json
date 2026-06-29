@@ -1,0 +1,31 @@
+{
+  "id": "level_01", "name": "绿色山丘", "subtitle": "Green Hills", "theme": "school",
+  "objective": "老师够不到塔顶的书！学生打不开宝箱！帮他们想办法！",
+  "gravity": "default", "ground": {"y": 660, "tile": "grass"},
+  "platforms": [
+    {"x": 250, "y": 510, "w": 200, "h": 70, "tile": "dirt"},
+    {"x": 520, "y": 450, "w": 180, "h": 70, "tile": "dirt"},
+    {"x": 380, "y": 400, "w": 120, "h": 50, "tile": "crate"},
+    {"x": 780, "y": 480, "w": 200, "h": 70, "tile": "dirt"},
+    {"x": 980, "y": 420, "w": 180, "h": 70, "tile": "dirt"},
+    {"x": 1120, "y": 280, "w": 140, "h": 80, "tile": "crate"},
+    {"x": 780, "y": 370, "w": 100, "h": 50, "tile": "crate"},
+    {"x": 65, "y": 590, "w": 30, "h": 70, "obj": "tree"},
+    {"x": 180, "y": 590, "w": 30, "h": 70, "obj": "tree"},
+    {"x": 440, "y": 590, "w": 30, "h": 70, "obj": "tree"},
+    {"x": 650, "y": 590, "w": 30, "h": 70, "obj": "tree"},
+    {"x": 880, "y": 590, "w": 30, "h": 70, "obj": "tree"},
+    {"x": 1100, "y": 590, "w": 30, "h": 70, "obj": "tree"},
+    {"x": 1250, "y": 590, "w": 30, "h": 70, "obj": "tree"}
+  ],
+  "task_objects": [
+    {"x": 1120, "y": 200, "kind": "book", "label": "魔法书", "id": "book_01"},
+    {"x": 380, "y": 360, "kind": "chest", "id": "chest_01"}
+  ],
+  "npcs": [
+    {"id": "teacher", "x": 120, "y": 600, "name": "老师", "dialog": "魔法书放在塔顶上，太高了我够不到！快帮我想想办法！", "need": {"type": "task_done", "task_id": "book_01"}},
+    {"id": "student", "x": 520, "y": 600, "name": "学生", "dialog": "那个木箱上有个宝箱，锁住了打不开！", "need": {"type": "task_done", "task_id": "chest_01"}}
+  ],
+  "starite": {"x": 1120, "y": 240, "hidden": true},
+  "recommended_words": ["ladder", "jetpack", "key"]
+}

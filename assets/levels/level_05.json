@@ -1,0 +1,23 @@
+{
+  "id": "level_05", "name": "天空之城", "subtitle": "Sky Tower", "theme": "space",
+  "objective": "天线在最高处坏了！想办法上去修好它！",
+  "gravity": "space", "ground": {"y": 660, "tile": "stone"},
+  "platforms": [
+    {"x": 640, "y": 690, "w": 2000, "h": 60, "tile": "stone"},
+    {"x": 200, "y": 460, "w": 160, "h": 50, "tile": "stone"},
+    {"x": 450, "y": 380, "w": 160, "h": 50, "tile": "stone"},
+    {"x": 300, "y": 290, "w": 140, "h": 50, "tile": "stone"},
+    {"x": 650, "y": 310, "w": 180, "h": 50, "tile": "stone"},
+    {"x": 500, "y": 210, "w": 140, "h": 50, "tile": "stone"},
+    {"x": 850, "y": 260, "w": 180, "h": 50, "tile": "stone"},
+    {"x": 720, "y": 150, "w": 220, "h": 80, "tile": "crate"},
+    {"x": 65, "y": 450, "w": 30, "h": 80, "obj": "tree"},
+    {"x": 1250, "y": 450, "w": 30, "h": 80, "obj": "tree"}
+  ],
+  "task_objects": [{"x": 720, "y": 90, "kind": "antenna", "id": "antenna_01"}],
+  "npcs": [
+    {"id": "astronaut", "x": 160, "y": 600, "name": "宇航员", "dialog": "天线在塔顶坏了！这么高光靠跳上不去，得找东西飞上去！修好了带一朵花给我庆祝！", "need": {"type": "all", "conditions": [{"type": "task_done", "task_id": "antenna_01"}, {"type": "item_near_npc", "name": "flower", "range": 200}]}}
+  ],
+  "starite": {"x": 720, "y": 100, "hidden": true},
+  "recommended_words": ["jetpack", "balloon", "flower"]
+}

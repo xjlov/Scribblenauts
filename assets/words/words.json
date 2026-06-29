@@ -1,0 +1,2017 @@
+{
+  "version": "2.0",
+  "words": [
+    {
+      "name": "fire",
+      "display": "Fire",
+      "category": "element",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": "water",
+        "provides": {
+          "warmth": 0.8,
+          "light": 1.0
+        }
+      },
+      "physics": {
+        "weight": 0.1,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        255,
+        100,
+        0
+      ]
+    },
+    {
+      "name": "water",
+      "display": "Water",
+      "category": "element",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "extinguishes": 1.0
+        }
+      },
+      "physics": {
+        "weight": 0.5,
+        "size": "medium",
+        "shape": "circle"
+      },
+      "color": [
+        50,
+        140,
+        255
+      ]
+    },
+    {
+      "name": "ice",
+      "display": "Ice",
+      "category": "element",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": "fire",
+        "provides": {
+          "cold": 0.8
+        }
+      },
+      "physics": {
+        "weight": 0.8,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        180,
+        230,
+        255
+      ]
+    },
+    {
+      "name": "wind",
+      "display": "Wind",
+      "category": "element",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "blow": 1.0
+        }
+      },
+      "physics": {
+        "weight": 0.01,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        200,
+        220,
+        255
+      ]
+    },
+    {
+      "name": "electricity",
+      "display": "Electricity",
+      "category": "element",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": "water",
+        "provides": {
+          "shock": 1.0,
+          "conductive": true
+        }
+      },
+      "physics": {
+        "weight": 0.05,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        255,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "wood",
+      "display": "Wood",
+      "category": "nature",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "fuel": 0.6
+        }
+      },
+      "physics": {
+        "weight": 1.5,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        160,
+        120,
+        60
+      ]
+    },
+    {
+      "name": "tree",
+      "display": "Tree",
+      "category": "nature",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "fuel": 1.0,
+          "shade": 0.5
+        }
+      },
+      "physics": {
+        "weight": 10.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        80,
+        160,
+        40
+      ]
+    },
+    {
+      "name": "rock",
+      "display": "Rock",
+      "category": "nature",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "barricade": 0.5,
+          "weight": 0.3
+        }
+      },
+      "physics": {
+        "weight": 3.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        130,
+        130,
+        140
+      ]
+    },
+    {
+      "name": "heated_rock",
+      "display": "Heated Rock",
+      "category": "nature",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": "water",
+        "provides": {
+          "warmth": 1.0,
+          "light": 0.4
+        }
+      },
+      "physics": {
+        "weight": 3.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        180,
+        100,
+        50
+      ]
+    },
+    {
+      "name": "sand",
+      "display": "Sand",
+      "category": "nature",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "diggable": true,
+        "scared_of": null,
+        "provides": {}
+      },
+      "physics": {
+        "weight": 0.3,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        220,
+        200,
+        140
+      ]
+    },
+    {
+      "name": "snow",
+      "display": "Snow",
+      "category": "nature",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "diggable": true,
+        "scared_of": "fire",
+        "provides": {
+          "cold": 0.5
+        }
+      },
+      "physics": {
+        "weight": 0.2,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        240,
+        245,
+        255
+      ]
+    },
+    {
+      "name": "vine",
+      "display": "Vine",
+      "category": "nature",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "climbable": true,
+        "scared_of": "fire",
+        "provides": {}
+      },
+      "physics": {
+        "weight": 0.5,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        50,
+        170,
+        50
+      ]
+    },
+    {
+      "name": "flower",
+      "display": "Flower",
+      "category": "nature",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "beauty": 0.5
+        }
+      },
+      "physics": {
+        "weight": 0.1,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        255,
+        120,
+        200
+      ]
+    },
+    {
+      "name": "axe",
+      "display": "Axe",
+      "category": "tool",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "cuts": 1.0
+        }
+      },
+      "physics": {
+        "weight": 1.5,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        140,
+        100,
+        60
+      ]
+    },
+    {
+      "name": "ladder",
+      "display": "Ladder",
+      "category": "tool",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "climbable": true,
+        "scared_of": null,
+        "provides": {
+          "elevation": 0.8
+        }
+      },
+      "physics": {
+        "weight": 3.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        180,
+        140,
+        80
+      ]
+    },
+    {
+      "name": "rope",
+      "display": "Rope",
+      "category": "tool",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "scared_of": "fire",
+        "provides": {}
+      },
+      "physics": {
+        "weight": 0.5,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        200,
+        180,
+        140
+      ]
+    },
+    {
+      "name": "key",
+      "display": "Key",
+      "category": "tool",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "conductive": true,
+        "scared_of": null,
+        "provides": {
+          "unlocks": 1.0
+        }
+      },
+      "physics": {
+        "weight": 0.2,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        255,
+        210,
+        50
+      ]
+    },
+    {
+      "name": "shovel",
+      "display": "Shovel",
+      "category": "tool",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "digs": 1.0
+        }
+      },
+      "physics": {
+        "weight": 1.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        120,
+        90,
+        60
+      ]
+    },
+    {
+      "name": "hammer",
+      "display": "Hammer",
+      "category": "tool",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "smashes": 1.0
+        }
+      },
+      "physics": {
+        "weight": 1.2,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        100,
+        80,
+        60
+      ]
+    },
+    {
+      "name": "bucket",
+      "display": "Bucket",
+      "category": "tool",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "contains_water": 0.5
+        }
+      },
+      "physics": {
+        "weight": 0.5,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        140,
+        140,
+        150
+      ]
+    },
+    {
+      "name": "cat",
+      "display": "Cat",
+      "category": "animal",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": "water",
+        "provides": {
+          "companionship": 0.5
+        }
+      },
+      "physics": {
+        "weight": 2.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        200,
+        140,
+        80
+      ]
+    },
+    {
+      "name": "dog",
+      "display": "Dog",
+      "category": "animal",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "companionship": 0.7,
+          "herds": 1.0
+        }
+      },
+      "physics": {
+        "weight": 3.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        180,
+        130,
+        80
+      ]
+    },
+    {
+      "name": "mouse",
+      "display": "Mouse",
+      "category": "animal",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": "cat",
+        "provides": {}
+      },
+      "physics": {
+        "weight": 0.2,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        150,
+        150,
+        150
+      ]
+    },
+    {
+      "name": "horse",
+      "display": "Horse",
+      "category": "animal",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": true,
+        "scared_of": null,
+        "provides": {
+          "transport": 0.8,
+          "elevation": 60
+        }
+      },
+      "physics": {
+        "weight": 8.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        160,
+        120,
+        60
+      ]
+    },
+    {
+      "name": "bird",
+      "display": "Bird",
+      "category": "animal",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": "cat",
+        "provides": {
+          "flight": 0.3
+        }
+      },
+      "physics": {
+        "weight": 0.3,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        80,
+        140,
+        220
+      ]
+    },
+    {
+      "name": "fish",
+      "display": "Fish",
+      "category": "animal",
+      "tags": {
+        "flammable": false,
+        "edible": true,
+        "rideable": false,
+        "scared_of": "cat",
+        "provides": {
+          "food": 0.3
+        }
+      },
+      "physics": {
+        "weight": 0.3,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        100,
+        180,
+        220
+      ]
+    },
+    {
+      "name": "sheep",
+      "display": "Sheep",
+      "category": "animal",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": "dog",
+        "provides": {
+          "wool": 0.5
+        }
+      },
+      "physics": {
+        "weight": 4.0,
+        "size": "medium",
+        "shape": "circle"
+      },
+      "color": [
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "apple",
+      "display": "Apple",
+      "category": "food",
+      "tags": {
+        "flammable": false,
+        "edible": true,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "food": 0.5
+        }
+      },
+      "physics": {
+        "weight": 0.2,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        220,
+        50,
+        50
+      ]
+    },
+    {
+      "name": "cake",
+      "display": "Cake",
+      "category": "food",
+      "tags": {
+        "flammable": false,
+        "edible": true,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "food": 0.8
+        }
+      },
+      "physics": {
+        "weight": 0.5,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        255,
+        180,
+        180
+      ]
+    },
+    {
+      "name": "bread",
+      "display": "Bread",
+      "category": "food",
+      "tags": {
+        "flammable": false,
+        "edible": true,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "food": 0.4
+        }
+      },
+      "physics": {
+        "weight": 0.3,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        210,
+        160,
+        90
+      ]
+    },
+    {
+      "name": "milk",
+      "display": "Milk",
+      "category": "food",
+      "tags": {
+        "flammable": false,
+        "edible": true,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "food": 0.3
+        }
+      },
+      "physics": {
+        "weight": 0.4,
+        "size": "small",
+        "shape": "rect"
+      },
+      "color": [
+        250,
+        250,
+        250
+      ]
+    },
+    {
+      "name": "boat",
+      "display": "Boat",
+      "category": "vehicle",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": true,
+        "scared_of": "fire",
+        "provides": {
+          "transport": 0.5,
+          "floats": 1.0
+        }
+      },
+      "physics": {
+        "weight": 5.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        140,
+        100,
+        60
+      ]
+    },
+    {
+      "name": "balloon",
+      "display": "Balloon",
+      "category": "vehicle",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": true,
+        "scared_of": "fire",
+        "provides": {
+          "elevation": 150,
+          "flight": 0.5
+        }
+      },
+      "physics": {
+        "weight": 0.2,
+        "size": "medium",
+        "shape": "circle"
+      },
+      "color": [
+        255,
+        80,
+        80
+      ]
+    },
+    {
+      "name": "flying_carpet",
+      "display": "Flying Carpet",
+      "category": "vehicle",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": true,
+        "scared_of": "fire",
+        "provides": {
+          "elevation": 200,
+          "transport": 0.8
+        }
+      },
+      "physics": {
+        "weight": 1.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        200,
+        100,
+        200
+      ]
+    },
+    {
+      "name": "jetpack",
+      "display": "Jetpack",
+      "category": "vehicle",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": true,
+        "scared_of": "water",
+        "provides": {
+          "elevation": 300,
+          "flight": 1.0
+        }
+      },
+      "physics": {
+        "weight": 1.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        100,
+        150,
+        200
+      ]
+    },
+    {
+      "name": "door",
+      "display": "Door",
+      "category": "building",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {}
+      },
+      "physics": {
+        "weight": 5.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        140,
+        100,
+        60
+      ]
+    },
+    {
+      "name": "fence",
+      "display": "Fence",
+      "category": "building",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "enclosure": 0.5
+        }
+      },
+      "physics": {
+        "weight": 2.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        160,
+        130,
+        80
+      ]
+    },
+    {
+      "name": "cage",
+      "display": "Cage",
+      "category": "building",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "enclosure": 1.0
+        }
+      },
+      "physics": {
+        "weight": 6.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        100,
+        100,
+        110
+      ]
+    },
+    {
+      "name": "doctor",
+      "display": "Doctor",
+      "category": "person",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "healing": 1.0
+        }
+      },
+      "physics": {
+        "weight": 4.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "chef",
+      "display": "Chef",
+      "category": "person",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "cooking": 1.0
+        }
+      },
+      "physics": {
+        "weight": 4.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        250,
+        240,
+        230
+      ]
+    },
+    {
+      "name": "knight",
+      "display": "Knight",
+      "category": "person",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "conductive": true,
+        "scared_of": null,
+        "provides": {
+          "protection": 1.0
+        }
+      },
+      "physics": {
+        "weight": 6.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        160,
+        160,
+        170
+      ]
+    },
+    {
+      "name": "cheese",
+      "display": "Cheese",
+      "category": "food",
+      "tags": {
+        "flammable": false,
+        "edible": true,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "food": 0.4
+        }
+      },
+      "physics": {
+        "weight": 0.3,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        255,
+        220,
+        100
+      ]
+    },
+    {
+      "name": "meat",
+      "display": "Meat",
+      "category": "food",
+      "tags": {
+        "flammable": true,
+        "edible": true,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "food": 0.7
+        }
+      },
+      "physics": {
+        "weight": 0.6,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        200,
+        100,
+        80
+      ]
+    },
+    {
+      "name": "spear",
+      "display": "Spear",
+      "category": "tool",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "cuts": 0.8
+        }
+      },
+      "physics": {
+        "weight": 1.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        140,
+        100,
+        60
+      ]
+    },
+    {
+      "name": "bow",
+      "display": "Bow",
+      "category": "tool",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "shoots": 0.7
+        }
+      },
+      "physics": {
+        "weight": 0.5,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        180,
+        140,
+        80
+      ]
+    },
+    {
+      "name": "pickaxe",
+      "display": "Pickaxe",
+      "category": "tool",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "digs": 1.0,
+          "smashes": 0.5
+        }
+      },
+      "physics": {
+        "weight": 1.5,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        130,
+        100,
+        70
+      ]
+    },
+    {
+      "name": "cow",
+      "display": "Cow",
+      "category": "animal",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "food": 0.5
+        }
+      },
+      "physics": {
+        "weight": 8.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        200,
+        180,
+        150
+      ]
+    },
+    {
+      "name": "chicken",
+      "display": "Chicken",
+      "category": "animal",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": "fox",
+        "provides": {
+          "food": 0.3
+        }
+      },
+      "physics": {
+        "weight": 1.0,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        240,
+        220,
+        180
+      ]
+    },
+    {
+      "name": "car",
+      "display": "Car",
+      "category": "vehicle",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": true,
+        "scared_of": null,
+        "provides": {
+          "transport": 1.0
+        }
+      },
+      "physics": {
+        "weight": 10.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        200,
+        50,
+        50
+      ]
+    },
+    {
+      "name": "truck",
+      "display": "Truck",
+      "category": "vehicle",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": true,
+        "scared_of": null,
+        "provides": {
+          "transport": 1.2
+        }
+      },
+      "physics": {
+        "weight": 15.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        80,
+        80,
+        200
+      ]
+    },
+    {
+      "name": "helicopter",
+      "display": "Helicopter",
+      "category": "vehicle",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": true,
+        "scared_of": null,
+        "provides": {
+          "flight": 0.8,
+          "transport": 0.5
+        }
+      },
+      "physics": {
+        "weight": 5.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        100,
+        180,
+        100
+      ]
+    },
+    {
+      "name": "chest",
+      "display": "Chest",
+      "category": "building",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "storage": 1.0
+        }
+      },
+      "physics": {
+        "weight": 3.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        160,
+        120,
+        60
+      ]
+    },
+    {
+      "name": "wall",
+      "display": "Wall",
+      "category": "building",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "blockage": 1.0
+        }
+      },
+      "physics": {
+        "weight": 20.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        130,
+        130,
+        150
+      ]
+    },
+    {
+      "name": "leaf",
+      "display": "Leaf",
+      "category": "nature",
+      "tags": {
+        "flammable": true,
+        "edible": true,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {}
+      },
+      "physics": {
+        "weight": 0.05,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        100,
+        200,
+        80
+      ]
+    },
+    {
+      "name": "mushroom",
+      "display": "Mushroom",
+      "category": "nature",
+      "tags": {
+        "flammable": false,
+        "edible": true,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "food": 0.2
+        }
+      },
+      "physics": {
+        "weight": 0.1,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        220,
+        180,
+        140
+      ]
+    },
+    {
+      "name": "lightning",
+      "display": "Lightning",
+      "category": "element",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "shock": 1.0,
+          "light": 1.0
+        }
+      },
+      "physics": {
+        "weight": 0.01,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        255,
+        255,
+        100
+      ]
+    },
+    {
+      "name": "soldier",
+      "display": "Soldier",
+      "category": "person",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "protection": 1.0
+        }
+      },
+      "physics": {
+        "weight": 5.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        100,
+        150,
+        100
+      ]
+    },
+    {
+      "name": "pie",
+      "display": "Pie",
+      "category": "food",
+      "tags": {
+        "flammable": false,
+        "edible": true,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "food": 0.6
+        }
+      },
+      "physics": {
+        "weight": 0.4,
+        "size": "medium",
+        "shape": "circle"
+      },
+      "color": [
+        220,
+        160,
+        80
+      ]
+    },
+    {
+      "name": "pizza",
+      "display": "Pizza",
+      "category": "food",
+      "tags": {
+        "flammable": false,
+        "edible": true,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "food": 0.8
+        }
+      },
+      "physics": {
+        "weight": 0.6,
+        "size": "medium",
+        "shape": "circle"
+      },
+      "color": [
+        240,
+        180,
+        100
+      ]
+    },
+    {
+      "name": "egg",
+      "display": "Egg",
+      "category": "food",
+      "tags": {
+        "flammable": false,
+        "edible": true,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "food": 0.2
+        }
+      },
+      "physics": {
+        "weight": 0.1,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        250,
+        240,
+        200
+      ]
+    },
+    {
+      "name": "sugar",
+      "display": "Sugar",
+      "category": "food",
+      "tags": {
+        "flammable": false,
+        "edible": true,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "food": 0.1
+        }
+      },
+      "physics": {
+        "weight": 0.3,
+        "size": "small",
+        "shape": "rect"
+      },
+      "color": [
+        250,
+        250,
+        250
+      ]
+    },
+    {
+      "name": "chocolate",
+      "display": "Chocolate",
+      "category": "food",
+      "tags": {
+        "flammable": false,
+        "edible": true,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "food": 0.5
+        }
+      },
+      "physics": {
+        "weight": 0.2,
+        "size": "small",
+        "shape": "rect"
+      },
+      "color": [
+        120,
+        60,
+        30
+      ]
+    },
+    {
+      "name": "candy",
+      "display": "Candy",
+      "category": "food",
+      "tags": {
+        "flammable": false,
+        "edible": true,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "food": 0.3
+        }
+      },
+      "physics": {
+        "weight": 0.1,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        255,
+        100,
+        200
+      ]
+    },
+    {
+      "name": "whip",
+      "display": "Whip",
+      "category": "tool",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "herds": 1.0
+        }
+      },
+      "physics": {
+        "weight": 0.3,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        180,
+        140,
+        100
+      ]
+    },
+    {
+      "name": "net",
+      "display": "Net",
+      "category": "tool",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "traps": 1.0
+        }
+      },
+      "physics": {
+        "weight": 0.8,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        160,
+        180,
+        200
+      ]
+    },
+    {
+      "name": "hook",
+      "display": "Hook",
+      "category": "tool",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "grabs": 1.0
+        }
+      },
+      "physics": {
+        "weight": 0.5,
+        "size": "small",
+        "shape": "rect"
+      },
+      "color": [
+        120,
+        120,
+        130
+      ]
+    },
+    {
+      "name": "magnet",
+      "display": "Magnet",
+      "category": "tool",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "attracts": 1.0
+        }
+      },
+      "physics": {
+        "weight": 0.8,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        180,
+        40,
+        40
+      ]
+    },
+    {
+      "name": "saw",
+      "display": "Saw",
+      "category": "tool",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "cuts": 1.0
+        }
+      },
+      "physics": {
+        "weight": 0.8,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        150,
+        150,
+        160
+      ]
+    },
+    {
+      "name": "fox",
+      "display": "Fox",
+      "category": "animal",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {}
+      },
+      "physics": {
+        "weight": 2.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        220,
+        120,
+        40
+      ]
+    },
+    {
+      "name": "bear",
+      "display": "Bear",
+      "category": "animal",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "protection": 0.8
+        }
+      },
+      "physics": {
+        "weight": 12.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        140,
+        100,
+        60
+      ]
+    },
+    {
+      "name": "snake",
+      "display": "Snake",
+      "category": "animal",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {}
+      },
+      "physics": {
+        "weight": 0.5,
+        "size": "small",
+        "shape": "rect"
+      },
+      "color": [
+        80,
+        180,
+        80
+      ]
+    },
+    {
+      "name": "frog",
+      "display": "Frog",
+      "category": "animal",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {}
+      },
+      "physics": {
+        "weight": 0.2,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        60,
+        200,
+        60
+      ]
+    },
+    {
+      "name": "rabbit",
+      "display": "Rabbit",
+      "category": "animal",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {}
+      },
+      "physics": {
+        "weight": 1.0,
+        "size": "small",
+        "shape": "circle"
+      },
+      "color": [
+        240,
+        230,
+        220
+      ]
+    },
+    {
+      "name": "train",
+      "display": "Train",
+      "category": "vehicle",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": true,
+        "scared_of": null,
+        "provides": {
+          "transport": 2.0
+        }
+      },
+      "physics": {
+        "weight": 30.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        60,
+        60,
+        60
+      ]
+    },
+    {
+      "name": "rocket",
+      "display": "Rocket",
+      "category": "vehicle",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": true,
+        "scared_of": null,
+        "provides": {
+          "flight": 1.5
+        }
+      },
+      "physics": {
+        "weight": 3.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        200,
+        200,
+        220
+      ]
+    },
+    {
+      "name": "bridge",
+      "display": "Bridge",
+      "category": "building",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "crosses": 1.0
+        }
+      },
+      "physics": {
+        "weight": 10.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        160,
+        120,
+        80
+      ]
+    },
+    {
+      "name": "tower",
+      "display": "Tower",
+      "category": "building",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "height": 1.0
+        }
+      },
+      "physics": {
+        "weight": 15.0,
+        "size": "large",
+        "shape": "rect"
+      },
+      "color": [
+        180,
+        170,
+        150
+      ]
+    },
+    {
+      "name": "tent",
+      "display": "Tent",
+      "category": "building",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "shelter": 0.5
+        }
+      },
+      "physics": {
+        "weight": 2.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        200,
+        180,
+        100
+      ]
+    },
+    {
+      "name": "stone",
+      "display": "Stone",
+      "category": "nature",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {}
+      },
+      "physics": {
+        "weight": 5.0,
+        "size": "medium",
+        "shape": "circle"
+      },
+      "color": [
+        140,
+        140,
+        150
+      ]
+    },
+    {
+      "name": "brick",
+      "display": "Brick",
+      "category": "nature",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {}
+      },
+      "physics": {
+        "weight": 2.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        180,
+        120,
+        80
+      ]
+    },
+    {
+      "name": "log",
+      "display": "Log",
+      "category": "nature",
+      "tags": {
+        "flammable": true,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "fuel": 0.5
+        }
+      },
+      "physics": {
+        "weight": 3.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        120,
+        80,
+        40
+      ]
+    },
+    {
+      "name": "king",
+      "display": "King",
+      "category": "person",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "leadership": 1.0
+        }
+      },
+      "physics": {
+        "weight": 4.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        180,
+        130,
+        50
+      ]
+    },
+    {
+      "name": "queen",
+      "display": "Queen",
+      "category": "person",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "leadership": 1.0
+        }
+      },
+      "physics": {
+        "weight": 4.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        200,
+        100,
+        200
+      ]
+    },
+    {
+      "name": "pirate",
+      "display": "Pirate",
+      "category": "person",
+      "tags": {
+        "flammable": false,
+        "edible": false,
+        "rideable": false,
+        "scared_of": null,
+        "provides": {
+          "protection": 0.5
+        }
+      },
+      "physics": {
+        "weight": 4.0,
+        "size": "medium",
+        "shape": "rect"
+      },
+      "color": [
+        100,
+        50,
+        50
+      ]
+    }
+  ]
+}
